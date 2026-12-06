@@ -110,7 +110,7 @@ Differences to know:
 
 ## About this package
 
-Trazo was designed by Julio Casares and written with Claude (Anthropic). Julio is not a professional programmer; he defined the scope, tested every version and reviewed the output. Bug reports and pull requests are welcome; please read the design principles above and [CONTRIBUTING.md](CONTRIBUTING.md) first.
+Trazo was designed by Julio C. and written with Claude (Anthropic). Julio is not a professional programmer; he defined the scope, tested every version and reviewed the output. Bug reports and pull requests are welcome; please read the design principles above and [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## License
 
