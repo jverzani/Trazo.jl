@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222">
+<rect width="600" height="400" fill="white"/>
+<defs><clipPath id="trazo-clip-10"><rect x="50.04" y="34" width="534.96" height="337"/></clipPath></defs>
+<g stroke="#e6e6e6" stroke-width="1"><line x1="50.04" y1="371" x2="585" y2="371"/><line x1="50.04" y1="281.85" x2="585" y2="281.85"/><line x1="50.04" y1="192.69" x2="585" y2="192.69"/><line x1="50.04" y1="103.54" x2="585" y2="103.54"/></g>
+<g clip-path="url(#trazo-clip-10)">
+<g fill="#1f77b4" fill-opacity="1" stroke="white" stroke-width="0.5"><rect x="63.41" y="157.03" width="35.66" height="213.97"/><rect x="197.15" y="103.54" width="35.66" height="267.46"/><rect x="330.89" y="174.86" width="35.66" height="196.14"/><rect x="464.63" y="50.05" width="35.66" height="320.95"/></g>
+<g fill="#ff7f0e" fill-opacity="1" stroke="white" stroke-width="0.5"><rect x="99.08" y="228.35" width="35.66" height="142.65"/><rect x="232.82" y="210.52" width="35.66" height="160.48"/><rect x="366.56" y="157.03" width="35.66" height="213.97"/><rect x="500.3" y="192.69" width="35.66" height="178.31"/></g>
+<g fill="#2ca02c" fill-opacity="1" stroke="white" stroke-width="0.5"><rect x="134.74" y="281.85" width="35.66" height="89.15"/><rect x="268.48" y="246.19" width="35.66" height="124.81"/><rect x="402.22" y="264.02" width="35.66" height="106.98"/><rect x="535.96" y="210.52" width="35.66" height="160.48"/></g>
+</g>
+<rect x="50.04" y="34" width="534.96" height="337" fill="none" stroke="#333333" stroke-width="1"/>
+<g stroke="#333333" stroke-width="1"><line x1="116.91" y1="371" x2="116.91" y2="376"/><line x1="250.65" y1="371" x2="250.65" y2="376"/><line x1="384.39" y1="371" x2="384.39" y2="376"/><line x1="518.13" y1="371" x2="518.13" y2="376"/><line x1="45.04" y1="371" x2="50.04" y2="371"/><line x1="45.04" y1="281.85" x2="50.04" y2="281.85"/><line x1="45.04" y1="192.69" x2="50.04" y2="192.69"/><line x1="45.04" y1="103.54" x2="50.04" y2="103.54"/></g>
+<g text-anchor="middle"><text x="116.91" y="389.6">Q1</text><text x="250.65" y="389.6">Q2</text><text x="384.39" y="389.6">Q3</text><text x="518.13" y="389.6">Q4</text></g>
+<g text-anchor="end"><text x="41.04" y="375.2">0</text><text x="41.04" y="286.05">5</text><text x="41.04" y="196.89">10</text><text x="41.04" y="107.74">15</text></g>
+<rect x="58.04" y="42" width="77.2" height="62" fill="white" fill-opacity="0.85" stroke="#cccccc" stroke-width="1"/>
+<rect x="70.04" y="50.8" width="16" height="8.4" fill="#1f77b4" fill-opacity="1" stroke="#1f77b4"/><text x="96.04" y="59.2">North</text>
+<rect x="70.04" y="68.8" width="16" height="8.4" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e"/><text x="96.04" y="77.2">South</text>
+<rect x="70.04" y="86.8" width="16" height="8.4" fill="#2ca02c" fill-opacity="1" stroke="#2ca02c"/><text x="96.04" y="95.2">East</text>
+<text x="317.52" y="24" text-anchor="middle" font-size="15" font-weight="bold">Grouped bars</text>
+<text transform="translate(20,202.5) rotate(-90)" text-anchor="middle">units</text>
+</svg>
