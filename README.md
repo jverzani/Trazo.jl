@@ -34,7 +34,7 @@ If you need more than this, Plots.jl and Makie.jl are excellent choices.
 ## Installation
 
 ```julia
-] add https://github.com/th85ac/Trazo.jl
+] add Trazo
 ```
 
 ## Quick start
