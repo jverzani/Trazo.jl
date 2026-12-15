@@ -77,7 +77,7 @@ Call forms: `plot(y)`, `plot(x, y)`, `plot(x, Y)` with a matrix (one series per 
 
 ## Attributes
 
-**Series:** `label`, `color` (`c`, `lc`, `mc`, `seriescolor`), `lw` (`linewidth`, `w`), `ls` (`linestyle`: `:solid`, `:dash`, `:dot`, `:dashdot`, `:dashdotdot`, `:none`), `marker` (`m`, `markershape`: `:circle`, `:square`/`:rect`, `:diamond`, `:utriangle`, `:dtriangle`, `:hexagon`, `:star5`, `:x`/`:xcross`, `:cross`/`:+`), `ms` (`markersize`), `alpha`, `seriestype` (`:line`, `:scatter`, `:bar`, `:steppre`, `:steppost`, `:stepmid`), `group`, `hover` (see [Tooltips](#tooltips)).
+**Series:** `label`, `color` (`c`, `lc`, `mc`, `seriescolor`), `lw` (`linewidth`, `w`), `ls` (`linestyle`: `:solid`, `:dash`, `:dot`, `:dashdot`, `:dashdotdot`, `:none`), `marker` (`m`, `markershape`: `:circle`, `:square`/`:rect`, `:diamond`, `:utriangle`, `:dtriangle`, `:hexagon`, `:star5`, `:x`/`:xcross`, `:cross`/`:+`), `ms` (`markersize`), `alpha`, `seriestype` (`:line`, `:scatter`, `:bar`, `:steppre`, `:steppost`, `:stepmid`), `group`.
 
 Plots shorthands work too: `line = (2, :dash, :red)`, `marker = (:circle, 6, 0.5, :blue)`.
 
@@ -88,21 +88,6 @@ Plots shorthands work too: `line = (2, :dash, :red)`, `marker = (:circle, 6, 0.5
 **Figure:** `title`, `xlabel`, `ylabel`, `xlims`, `ylims`, `xticks`/`yticks` (positions, `(positions, labels)` or `false`), `xrotation`, `xscale`/`yscale` (`:identity`, `:log10`), `aspect_ratio = :equal`, `legend` (`:best`, `:topright`, `:topleft`, `:bottomright`, `:bottomleft`, `:outertopright`, `:outerright`, `false`), `grid`, `size`, `fontsize`, `colorbar`, `clims`.
 
 **3D:** `zlabel`, `zlims`, `camera = (azimuth, elevation)` in degrees (default `(-60, 30)`).
-
-## Tooltips
-
-In a browser or a notebook, moving the cursor near a line, point or bar shows the coordinates of the nearest data point (2D and polar plots; not heatmaps, contours, boxplots, violins, quivers or 3D). The SVG carries the data and a few lines of JavaScript for this, with no external files. Where SVGs are treated as images (Typst, LaTeX, Inkscape, `<img>` tags) the plot is displayed without tooltips.
-
-As in Plots.jl, `hover` applies to a series:
-
-```julia
-scatter(x, y; hover = names)         # your text for each point instead of the coordinates
-plot!(x, fit; hover = false)         # no tooltips for this series
-plot!(fig; hover = false)            # none for the whole figure
-Trazo.HOVER[] = false                # none for the session, unless a series or figure asks
-```
-
-For a matrix of series, a vector of texts is shared and a matrix gives one column per series. `"\n"` in a text starts a new line. Tooltips make the file larger; series without them add nothing.
 
 ## Coming from Plots.jl
 
